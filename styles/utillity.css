@@ -1,0 +1,17 @@
+.grid{
+  display: grid;
+}
+
+.grid-dir-col{
+  grid-auto-flow: column;
+}
+
+.h1{
+  font: var(--lg-title)
+}
+
+.subtitle{
+  font: var(--subtitle-text);
+}
+
+

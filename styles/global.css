@@ -15,28 +15,39 @@
   --gray200:#C0C4CE;
   --gray300:#878EA1;
   --gray400:#292C34;
-  --gray600:#16181d;
+  --gray500:#16181d;
   --gray600:#0D0E11;
   
   --font-asap: "Asap", sans-serif;
   --font-inconsolata: "Inconsolata", sans-serif;
-  --font-maven: "Inconsolata", sans-serif;
+  --font-maven: "Maven Pro", sans-serif;
 
-  --asap-lg: 700 56px/120% var(--font-asap);
-  --asap-md: 700 24px/120% var(--font-asap);
-  --asap-sm: 700 16px/120% var(--font-asap);
+  --lg-title: 700 56px/120% var(--font-asap);
+  --md-title: 700 24px/120% var(--font-asap);
+  --sm-title: 700 16px/120% var(--font-asap);
 
-  --sub-inconsolata: 400 20px/120% var(--font-inconsolata);
+  --subtitle-text: 400 20px/120% var(--font-inconsolata);
 
-  --maven-md: 400 16px/140% var(--font-maven);
-  --maven-sm: 400 14px/140% var(--font-maven);
+  --md-text: 400 16px/140% var(--font-maven);
+  --sm-text: 400 14px/140% var(--font-maven);
 }
 
 body{
-  font: var(--maven-sm);
+  font: var(--sm-text);
   color: var(--gray200);
+
+  background-color: var(--gray500);
 }
 
 h1,h2,h3{
   font: inherit;
+}
+
+ul{
+  list-style: none;
+}
+
+.container{
+  margin: auto;
+  max-width: 1366px;
 }

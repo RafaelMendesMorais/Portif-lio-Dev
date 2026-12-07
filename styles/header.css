@@ -1,0 +1,76 @@
+header {
+  background-image: url(../assets/Background_Intro.png);
+  background-repeat: no-repeat;
+  justify-items: center;
+  background-position: center;
+  background-size: 100%;
+  align-items: start;
+
+
+  .avatar {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    margin-inline: auto;
+    margin-block: 120px 64px;
+
+  }
+
+  .avatar img:first-child {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 2px solid var(--red);
+    border-radius: 50%;
+  }
+
+  .avatar img:last-child {
+    position: absolute;
+    width: 31px;
+    right: 2px;
+    bottom: -5px;
+  }
+
+  .intro {
+    max-width: 680px;
+    text-align: center;
+
+    span {
+      color: var(--red)
+    }
+
+    h1 {
+      padding-block: 8px 20px;
+    }
+  }
+
+
+  .tags {
+    margin-top: 80px;
+    gap: 16px;
+    font: var(--md-text);
+
+    li {
+      background-color: var(--gray400);
+      display: flex;
+      align-items: center;
+      padding: 8px 16px;
+
+      border-radius: 999px;
+      gap: 8px;
+      text-align: center;
+
+    }
+
+    img {
+      height: 24px;
+      aspect-ratio: 1/1;
+    }
+
+  }
+
+  .set {
+    margin-block: 100px;
+  }
+}
