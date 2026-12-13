@@ -1,0 +1,19 @@
+section {
+
+  .contact {
+    h2 {
+      color: var(--gray100);
+    }
+
+    span {
+      color: var(--purple);
+    }
+
+    >div:first-child {
+      gap: 8px;
+
+    }
+  }
+
+
+}
