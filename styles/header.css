@@ -43,6 +43,11 @@ header {
 
     h1 {
       padding-block: 8px 20px;
+      color: var(--gray100);
+    }
+
+    p:last-child{
+      color: var(--gray300);
     }
   }
 

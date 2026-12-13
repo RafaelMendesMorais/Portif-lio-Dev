@@ -10,6 +10,14 @@
   font: var(--lg-title)
 }
 
+.h2{
+  font: var(--md-title)
+}
+
+.h3{
+  font: var(--sm-title)
+}
+
 .subtitle{
   font: var(--subtitle-text);
 }
