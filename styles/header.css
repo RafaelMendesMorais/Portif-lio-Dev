@@ -6,6 +6,7 @@ header {
   background-size: 100%;
   align-items: start;
 
+  padding-inline: 30px;
 
   .avatar {
     position: relative;
@@ -71,6 +72,6 @@ header {
   }
 
   .set {
-    margin-block: 100px;
+    margin-block: 94px 57px;
   }
 }
