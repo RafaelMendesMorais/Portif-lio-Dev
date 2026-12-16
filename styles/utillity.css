@@ -26,4 +26,8 @@
   font: var(--subtitle-text);
 }
 
+.gap16{
+  gap: 16px
+}
+
 

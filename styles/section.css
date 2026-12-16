@@ -1,0 +1,74 @@
+#contact {
+  background-image: url(../assets/Background_Contacts.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+
+
+  justify-items: center;
+  padding-block: 128px 200px;
+
+  .contact {
+
+    h2 {
+      justify-self: center;
+      color: var(--gray100);
+    }
+
+    span {
+      justify-self: center;
+      color: var(--purple);
+    }
+
+    p {
+      justify-self: center;
+    }
+
+    >div:first-child {
+      gap: 8px;
+      margin-bottom: 48px;
+    }
+  }
+
+  .links {
+    align-items: center;
+    padding: 20px;
+    background-color: var(--gray400);
+    margin-inline: 10px;
+    border-radius: 8px;
+
+
+    >div {
+      grid-template-columns: 32px minmax(0, 1fr);
+      gap: 12px;
+      align-items: center;
+    }
+
+
+    span {
+      display: inline-block;
+      background-image: url(../assets/icons/ArrowUpRight.svg);
+      background-size: contain;
+      height: 20px;
+      width: 20px;
+    }
+
+    &:hover span {
+      background-image: url(../assets/icons/ArrowUpRight-blue.svg)
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+    }
+
+  }
+
+  .links:hover {
+    border: 1px solid var(--blue)
+  }
+
+}
+
