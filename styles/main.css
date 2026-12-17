@@ -27,7 +27,13 @@ main {
         height: auto;
         border-radius: 8px;
       }
+
+      &:hover{
+        border: 2px solid var(--gray300)
+      }
     }
+
+    
   }
 
   span {
